@@ -13,6 +13,9 @@ A functional proof-of-concept bedside call system designed for hospital wards, b
 - **Noise Immunity:** External pull-down resistors eliminate floating-pin false triggers.
 - **State-Latching Firmware:** Software flags keep the active bed number latched on the LCD until a nurse clears the alert via the reset button.
 
-## Circuit Schematic & Prototype
-![Proteus Schematic](schematic.png)
-![Hardware Prototype](prototype.jpg)
+## Proteus Simulation Results
+### System Ready State
+![System Ready State](NAS.jpeg)
+
+### Active Bed Alert State
+![Active Bed Alert State](NAS2.jpeg)
